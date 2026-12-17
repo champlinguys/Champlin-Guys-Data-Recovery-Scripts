@@ -1,0 +1,91 @@
+IMG_0099.JPG 
+  seam? file-cluster 22 (disk 22914) row 66; natural={'c': 22914, 'comb': 17.53, 'edge': 6.99, 'th': 10.53, 'n': 800, 'st': 0}; best=[{'c': 24962, 'comb': 2.6, 'edge': 1.25, 'th': 1.35, 'n': 800, 'st': 0}, {'c': 20881, 'comb': 6.78, 'edge': 3.17, 'th': 3.61, 'n': 800, 'st': 0}, {'c': 20345, 'comb': 7.13, 'edge': 3.34, 'th': 3.8, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 24962
+  seam? file-cluster 140 (disk 25080) row 403; natural={'c': 25080, 'comb': 4.45, 'edge': 1.72, 'th': 2.73, 'n': 800, 'st': 0}; best=[{'c': 25080, 'comb': 4.45, 'edge': 1.72, 'th': 2.73, 'n': 800, 'st': 0}, {'c': 2617, 'comb': 8.8, 'edge': 4.06, 'th': 4.74, 'n': 800, 'st': 0}, {'c': 60236, 'comb': 8.88, 'edge': 4.49, 'th': 4.4, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 141 (disk 25081) row 405; natural={'c': 25081, 'comb': 4.29, 'edge': 2.1, 'th': 2.19, 'n': 800, 'st': 0}; best=[{'c': 25081, 'comb': 4.29, 'edge': 2.1, 'th': 2.19, 'n': 800, 'st': 0}, {'c': 26959, 'comb': 7.42, 'edge': 3.39, 'th': 4.03, 'n': 800, 'st': 0}, {'c': 63825, 'comb': 7.98, 'edge': 4.01, 'th': 3.97, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 142 (disk 25082) row 407; natural={'c': 25082, 'comb': 4.26, 'edge': 1.95, 'th': 2.31, 'n': 800, 'st': 0}; best=[{'c': 25082, 'comb': 4.26, 'edge': 1.95, 'th': 2.31, 'n': 800, 'st': 0}, {'c': 60484, 'comb': 8.28, 'edge': 3.61, 'th': 4.68, 'n': 800, 'st': 0}, {'c': 32803, 'comb': 8.38, 'edge': 4.07, 'th': 4.31, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 149 (disk 25089) row 425; natural={'c': 25089, 'comb': 2.8, 'edge': 1.45, 'th': 1.35, 'n': 800, 'st': 0}; best=[{'c': 25089, 'comb': 2.8, 'edge': 1.45, 'th': 1.35, 'n': 800, 'st': 0}, {'c': 46616, 'comb': 7.08, 'edge': 3.08, 'th': 4.0, 'n': 800, 'st': 0}, {'c': 6118, 'comb': 7.58, 'edge': 3.49, 'th': 4.09, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 150 (disk 25090) row 428; natural={'c': 25090, 'comb': 1000000000.0, 'edge': 219076217.87, 'th': 102979721.8, 'n': 0, 'st': 3}; best=[{'c': 14826, 'comb': 11.61, 'edge': 5.08, 'th': 6.53, 'n': 800, 'st': 0}, {'c': 9816, 'comb': 14.06, 'edge': 6.01, 'th': 8.05, 'n': 800, 'st': 0}, {'c': 65909, 'comb': 14.54, 'edge': 6.49, 'th': 8.05, 'n': 800, 'st': 0}]
+    -> no plausible continuation on the card: data missing from here
+  FINAL mcus 138699/157464 (88.1%) status 1  runs [(22892, 22), (24962, 128)] missing_at=150
+IMG_0032.JPG 
+  seam? file-cluster 62 (disk 65618) row 206; natural={'c': 65618, 'comb': 21.15, 'edge': 11.17, 'th': 9.98, 'n': 726, 'st': 5}; best=[{'c': 65620, 'comb': 2.61, 'edge': 1.45, 'th': 1.16, 'n': 800, 'st': 0}, {'c': 60955, 'comb': 6.55, 'edge': 3.28, 'th': 3.27, 'n': 800, 'st': 0}, {'c': 7451, 'comb': 10.28, 'edge': 4.93, 'th': 5.35, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 65620
+  seam? file-cluster 108 (disk 65666) row 354; natural={'c': 65666, 'comb': 23.56, 'edge': 10.0, 'th': 13.56, 'n': 800, 'st': 0}; best=[{'c': 3307, 'comb': 1.9, 'edge': 1.21, 'th': 0.69, 'n': 800, 'st': 0}, {'c': 7917, 'comb': 6.35, 'edge': 2.91, 'th': 3.44, 'n': 800, 'st': 0}, {'c': 67469, 'comb': 6.59, 'edge': 2.98, 'th': 3.61, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 3307
+  seam? file-cluster 111 (disk 3310) row 364; natural={'c': 3310, 'comb': 23.75, 'edge': 12.34, 'th': 11.4, 'n': 800, 'st': 0}; best=[{'c': 3314, 'comb': 2.0, 'edge': 1.2, 'th': 0.8, 'n': 800, 'st': 0}, {'c': 32672, 'comb': 7.79, 'edge': 3.29, 'th': 4.5, 'n': 800, 'st': 0}, {'c': 32668, 'comb': 7.84, 'edge': 3.27, 'th': 4.57, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 3314
+  seam? file-cluster 117 (disk 3320) row 385; natural={'c': 3320, 'comb': 17.6, 'edge': 9.81, 'th': 7.78, 'n': 800, 'st': 0}; best=[{'c': 6648, 'comb': 2.05, 'edge': 1.12, 'th': 0.93, 'n': 800, 'st': 0}, {'c': 6715, 'comb': 8.62, 'edge': 3.78, 'th': 4.84, 'n': 800, 'st': 0}, {'c': 6706, 'comb': 8.66, 'edge': 3.89, 'th': 4.76, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 6648
+  seam? file-cluster 127 (disk 6658) row 426; natural={'c': 6658, 'comb': 1000000000.0, 'edge': 328230285.85, 'th': 143818529.65, 'n': 1, 'st': 5}; best=[{'c': 10182, 'comb': 1.7, 'edge': 0.88, 'th': 0.82, 'n': 800, 'st': 0}, {'c': 67479, 'comb': 8.52, 'edge': 3.75, 'th': 4.77, 'n': 800, 'st': 0}, {'c': 7467, 'comb': 8.56, 'edge': 3.72, 'th': 4.83, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 10182
+  seam? file-cluster 135 (disk 10190) row 463; natural={'c': 10190, 'comb': 1000000000.0, 'edge': 328230285.85, 'th': 143818529.65, 'n': 0, 'st': 3}; best=[{'c': 10368, 'comb': 2.93, 'edge': 1.52, 'th': 1.42, 'n': 800, 'st': 0}, {'c': 66820, 'comb': 6.08, 'edge': 2.69, 'th': 3.4, 'n': 800, 'st': 0}, {'c': 65540, 'comb': 6.35, 'edge': 2.78, 'th': 3.58, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 10368
+  seam? file-cluster 137 (disk 10370) row 473; natural={'c': 10370, 'comb': 34.2, 'edge': 13.74, 'th': 20.46, 'n': 800, 'st': 0}; best=[{'c': 11804, 'comb': 2.77, 'edge': 0.61, 'th': 2.16, 'n': 800, 'st': 0}, {'c': 66821, 'comb': 6.18, 'edge': 2.91, 'th': 3.26, 'n': 800, 'st': 0}, {'c': 66707, 'comb': 7.38, 'edge': 3.13, 'th': 4.25, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 11804
+  seam? file-cluster 138 (disk 11805) row 478; natural={'c': 11805, 'comb': 2.91, 'edge': 0.62, 'th': 2.29, 'n': 800, 'st': 0}; best=[{'c': 11805, 'comb': 2.91, 'edge': 0.62, 'th': 2.29, 'n': 800, 'st': 0}, {'c': 67176, 'comb': 5.99, 'edge': 2.71, 'th': 3.29, 'n': 800, 'st': 0}, {'c': 66964, 'comb': 6.62, 'edge': 2.7, 'th': 3.92, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 139 (disk 11806) row 481; natural={'c': 11806, 'comb': 1000000000.0, 'edge': 328230285.85, 'th': 143818529.65, 'n': 0, 'st': 2}; best=[{'c': 11806, 'comb': 1000000000.0, 'edge': 328230285.85, 'th': 143818529.65, 'n': 0, 'st': 2}, {'c': 3, 'comb': 1000000000.0, 'edge': 328230285.85, 'th': 143818529.65, 'n': 0, 'st': 2}, {'c': 4, 'comb': 1000000000.0, 'edge': 328230285.85, 'th': 143818529.65, 'n': 0, 'st': 2}]
+    -> keep natural
+  nothing suspicious
+  FINAL mcus 155844/157464 (99.0%) status 2  runs [(65556, 62), (65620, 46), (3307, 3), (3314, 6), (6648, 10), (10182, 8), (10368, 2), (11804, 15)] missing_at=None
+IMG_0033.JPG 
+  override start chain [11818] then 11899
+  seam? file-cluster 8 (disk 11906) row 33; natural={'c': 11906, 'comb': 60.85, 'edge': 34.47, 'th': 26.38, 'n': 800, 'st': 0}; best=[{'c': 16258, 'comb': 2.38, 'edge': 1.17, 'th': 1.2, 'n': 800, 'st': 0}, {'c': 26645, 'comb': 18.9, 'edge': 7.31, 'th': 11.58, 'n': 800, 'st': 0}, {'c': 15354, 'comb': 19.07, 'edge': 7.11, 'th': 11.96, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 16258
+  seam? file-cluster 15 (disk 16265) row 65; natural={'c': 16265, 'comb': 1000000000.0, 'edge': 485951602.82, 'th': 270939118.44, 'n': 0, 'st': 3}; best=[{'c': 25856, 'comb': 3.27, 'edge': 1.56, 'th': 1.71, 'n': 800, 'st': 0}, {'c': 8475, 'comb': 13.1, 'edge': 5.37, 'th': 7.73, 'n': 800, 'st': 0}, {'c': 65571, 'comb': 13.62, 'edge': 5.2, 'th': 8.42, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 25856
+  seam? file-cluster 17 (disk 25858) row 73; natural={'c': 25858, 'comb': 44.16, 'edge': 16.29, 'th': 27.86, 'n': 800, 'st': 0}; best=[{'c': 25942, 'comb': 2.62, 'edge': 1.26, 'th': 1.35, 'n': 800, 'st': 0}, {'c': 8259, 'comb': 15.62, 'edge': 6.2, 'th': 9.42, 'n': 800, 'st': 0}, {'c': 63822, 'comb': 18.01, 'edge': 6.75, 'th': 11.26, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 25942
+  seam? file-cluster 21 (disk 25946) row 90; natural={'c': 25946, 'comb': 3.69, 'edge': 1.58, 'th': 2.11, 'n': 800, 'st': 0}; best=[{'c': 25946, 'comb': 3.69, 'edge': 1.58, 'th': 2.11, 'n': 800, 'st': 0}, {'c': 8019, 'comb': 15.8, 'edge': 6.07, 'th': 9.74, 'n': 800, 'st': 0}, {'c': 8017, 'comb': 16.94, 'edge': 6.32, 'th': 10.62, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 22 (disk 25947) row 94; natural={'c': 25947, 'comb': 4.0, 'edge': 1.6, 'th': 2.4, 'n': 800, 'st': 0}; best=[{'c': 25947, 'comb': 4.0, 'edge': 1.6, 'th': 2.4, 'n': 800, 'st': 0}, {'c': 65580, 'comb': 14.22, 'edge': 6.17, 'th': 8.05, 'n': 800, 'st': 0}, {'c': 65563, 'comb': 15.35, 'edge': 6.54, 'th': 8.81, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 25 (disk 25950) row 105; natural={'c': 25950, 'comb': 4.18, 'edge': 1.69, 'th': 2.5, 'n': 800, 'st': 0}; best=[{'c': 25950, 'comb': 4.18, 'edge': 1.69, 'th': 2.5, 'n': 800, 'st': 0}, {'c': 7564, 'comb': 17.49, 'edge': 6.14, 'th': 11.35, 'n': 800, 'st': 0}, {'c': 63820, 'comb': 17.66, 'edge': 6.81, 'th': 10.85, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 27 (disk 25952) row 112; natural={'c': 25952, 'comb': 4.96, 'edge': 1.86, 'th': 3.11, 'n': 800, 'st': 0}; best=[{'c': 25952, 'comb': 4.96, 'edge': 1.86, 'th': 3.11, 'n': 800, 'st': 0}, {'c': 10607, 'comb': 16.71, 'edge': 6.58, 'th': 10.12, 'n': 800, 'st': 0}, {'c': 67106, 'comb': 17.35, 'edge': 6.89, 'th': 10.45, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 28 (disk 25953) row 115; natural={'c': 25953, 'comb': 4.4, 'edge': 1.86, 'th': 2.54, 'n': 800, 'st': 0}; best=[{'c': 25953, 'comb': 4.4, 'edge': 1.86, 'th': 2.54, 'n': 800, 'st': 0}, {'c': 25955, 'comb': 12.41, 'edge': 5.68, 'th': 6.73, 'n': 800, 'st': 0}, {'c': 60887, 'comb': 14.22, 'edge': 6.21, 'th': 8.01, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 29 (disk 25954) row 119; natural={'c': 25954, 'comb': 4.44, 'edge': 1.94, 'th': 2.5, 'n': 800, 'st': 0}; best=[{'c': 25954, 'comb': 4.44, 'edge': 1.94, 'th': 2.5, 'n': 800, 'st': 0}, {'c': 66677, 'comb': 17.91, 'edge': 6.94, 'th': 10.97, 'n': 800, 'st': 0}, {'c': 67415, 'comb': 17.95, 'edge': 6.79, 'th': 11.15, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 31 (disk 25956) row 126; natural={'c': 25956, 'comb': 3.82, 'edge': 1.78, 'th': 2.03, 'n': 800, 'st': 0}; best=[{'c': 25956, 'comb': 3.82, 'edge': 1.78, 'th': 2.03, 'n': 800, 'st': 0}, {'c': 63810, 'comb': 16.97, 'edge': 6.73, 'th': 10.24, 'n': 800, 'st': 0}, {'c': 65590, 'comb': 17.76, 'edge': 7.16, 'th': 10.6, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 32 (disk 25957) row 129; natural={'c': 25957, 'comb': 1000000000.0, 'edge': 15.56, 'th': 4.42, 'n': 11, 'st': 3}; best=[{'c': 30209, 'comb': 3.99, 'edge': 1.88, 'th': 2.11, 'n': 800, 'st': 0}, {'c': 65587, 'comb': 15.02, 'edge': 6.09, 'th': 8.93, 'n': 800, 'st': 0}, {'c': 32896, 'comb': 15.64, 'edge': 6.78, 'th': 8.87, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 30209
+  seam? file-cluster 33 (disk 30210) row 133; natural={'c': 30210, 'comb': 31.66, 'edge': 12.56, 'th': 19.09, 'n': 800, 'st': 0}; best=[{'c': 30838, 'comb': 4.43, 'edge': 1.94, 'th': 2.49, 'n': 800, 'st': 0}, {'c': 30848, 'comb': 14.76, 'edge': 6.09, 'th': 8.67, 'n': 800, 'st': 0}, {'c': 27215, 'comb': 15.26, 'edge': 6.6, 'th': 8.67, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 30838
+  seam? file-cluster 35 (disk 30840) row 140; natural={'c': 30840, 'comb': 4.18, 'edge': 1.94, 'th': 2.24, 'n': 800, 'st': 0}; best=[{'c': 30840, 'comb': 4.18, 'edge': 1.94, 'th': 2.24, 'n': 800, 'st': 0}, {'c': 32892, 'comb': 15.68, 'edge': 6.2, 'th': 9.48, 'n': 800, 'st': 0}, {'c': 13663, 'comb': 15.96, 'edge': 6.75, 'th': 9.21, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 36 (disk 30841) row 143; natural={'c': 30841, 'comb': 4.25, 'edge': 1.93, 'th': 2.32, 'n': 800, 'st': 0}; best=[{'c': 30841, 'comb': 4.25, 'edge': 1.93, 'th': 2.32, 'n': 800, 'st': 0}, {'c': 32893, 'comb': 16.71, 'edge': 6.94, 'th': 9.77, 'n': 800, 'st': 0}, {'c': 7508, 'comb': 17.29, 'edge': 6.95, 'th': 10.35, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 38 (disk 30843) row 150; natural={'c': 30843, 'comb': 4.27, 'edge': 2.06, 'th': 2.2, 'n': 800, 'st': 0}; best=[{'c': 30843, 'comb': 4.27, 'edge': 2.06, 'th': 2.2, 'n': 800, 'st': 0}, {'c': 7825, 'comb': 17.36, 'edge': 7.69, 'th': 9.67, 'n': 800, 'st': 0}, {'c': 60901, 'comb': 19.43, 'edge': 8.21, 'th': 11.22, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 39 (disk 30844) row 153; natural={'c': 30844, 'comb': 4.07, 'edge': 1.91, 'th': 2.16, 'n': 800, 'st': 0}; best=[{'c': 30844, 'comb': 4.07, 'edge': 1.91, 'th': 2.16, 'n': 800, 'st': 0}, {'c': 65610, 'comb': 18.14, 'edge': 7.45, 'th': 10.69, 'n': 800, 'st': 0}, {'c': 26965, 'comb': 18.51, 'edge': 7.43, 'th': 11.09, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 40 (disk 30845) row 157; natural={'c': 30845, 'comb': 4.13, 'edge': 1.88, 'th': 2.25, 'n': 800, 'st': 0}; best=[{'c': 30845, 'comb': 4.13, 'edge': 1.88, 'th': 2.25, 'n': 800, 'st': 0}, {'c': 65598, 'comb': 15.26, 'edge': 6.39, 'th': 8.87, 'n': 800, 'st': 0}, {'c': 65588, 'comb': 16.15, 'edge': 6.83, 'th': 9.32, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 41 (disk 30846) row 160; natural={'c': 30846, 'comb': 4.53, 'edge': 2.01, 'th': 2.52, 'n': 800, 'st': 0}; best=[{'c': 30846, 'comb': 4.53, 'edge': 2.01, 'th': 2.52, 'n': 800, 'st': 0}, {'c': 65604, 'comb': 14.73, 'edge': 6.31, 'th': 8.43, 'n': 800, 'st': 0}, {'c': 65605, 'comb': 16.16, 'edge': 6.76, 'th': 9.4, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 45 (disk 30850) row 174; natural={'c': 30850, 'comb': 38.3, 'edge': 14.41, 'th': 23.89, 'n': 800, 'st': 0}; best=[{'c': 32892, 'comb': 3.6, 'edge': 1.78, 'th': 1.82, 'n': 800, 'st': 0}, {'c': 65615, 'comb': 18.28, 'edge': 7.68, 'th': 10.59, 'n': 800, 'st': 0}, {'c': 65599, 'comb': 18.46, 'edge': 7.44, 'th': 11.02, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 32892
+  seam? file-cluster 51 (disk 32898) row 194; natural={'c': 32898, 'comb': 39.36, 'edge': 13.66, 'th': 25.7, 'n': 800, 'st': 0}; best=[{'c': 60949, 'comb': 3.71, 'edge': 1.8, 'th': 1.91, 'n': 800, 'st': 0}, {'c': 65622, 'comb': 13.12, 'edge': 5.66, 'th': 7.46, 'n': 800, 'st': 0}, {'c': 65611, 'comb': 14.78, 'edge': 6.49, 'th': 8.29, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 60949
+  seam? file-cluster 69 (disk 60967) row 257; natural={'c': 60967, 'comb': 4.09, 'edge': 1.8, 'th': 2.29, 'n': 800, 'st': 0}; best=[{'c': 60967, 'comb': 4.09, 'edge': 1.8, 'th': 2.29, 'n': 800, 'st': 0}, {'c': 2585, 'comb': 20.15, 'edge': 8.71, 'th': 11.44, 'n': 800, 'st': 0}, {'c': 32716, 'comb': 20.2, 'edge': 8.69, 'th': 11.51, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 71 (disk 60969) row 264; natural={'c': 60969, 'comb': 4.05, 'edge': 1.82, 'th': 2.23, 'n': 800, 'st': 0}; best=[{'c': 60969, 'comb': 4.05, 'edge': 1.82, 'th': 2.23, 'n': 800, 'st': 0}, {'c': 65525, 'comb': 12.87, 'edge': 5.34, 'th': 7.52, 'n': 800, 'st': 0}, {'c': 22589, 'comb': 18.73, 'edge': 7.33, 'th': 11.39, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 72 (disk 60970) row 267; natural={'c': 60970, 'comb': 1000000000.0, 'edge': 16.01, 'th': 4.25, 'n': 11, 'st': 3}; best=[{'c': 65524, 'comb': 3.6, 'edge': 1.71, 'th': 1.89, 'n': 800, 'st': 0}, {'c': 65526, 'comb': 15.72, 'edge': 6.6, 'th': 9.12, 'n': 800, 'st': 0}, {'c': 65633, 'comb': 16.46, 'edge': 6.73, 'th': 9.73, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 65524
+  seam? file-cluster 79 (disk 65531) row 293; natural={'c': 65531, 'comb': 3.85, 'edge': 1.82, 'th': 2.03, 'n': 800, 'st': 0}; best=[{'c': 65531, 'comb': 3.85, 'edge': 1.82, 'th': 2.03, 'n': 800, 'st': 0}, {'c': 26968, 'comb': 15.0, 'edge': 6.2, 'th': 8.81, 'n': 800, 'st': 0}, {'c': 7599, 'comb': 15.0, 'edge': 5.95, 'th': 9.05, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 81 (disk 65533) row 300; natural={'c': 65533, 'comb': 4.32, 'edge': 1.83, 'th': 2.49, 'n': 800, 'st': 0}; best=[{'c': 65533, 'comb': 4.32, 'edge': 1.83, 'th': 2.49, 'n': 800, 'st': 0}, {'c': 65635, 'comb': 16.41, 'edge': 6.31, 'th': 10.09, 'n': 800, 'st': 0}, {'c': 65589, 'comb': 16.72, 'edge': 6.69, 'th': 10.03, 'n': 800, 'st': 0}]
+    -> keep natural
+  seam? file-cluster 86 (disk 65538) row 318; natural={'c': 65538, 'comb': 23.62, 'edge': 8.62, 'th': 14.99, 'n': 800, 'st': 0}; best=[{'c': 7426, 'comb': 4.16, 'edge': 1.71, 'th': 2.44, 'n': 800, 'st': 0}, {'c': 7601, 'comb': 14.77, 'edge': 5.78, 'th': 8.99, 'n': 800, 'st': 0}, {'c': 9273, 'comb': 15.4, 'edge': 5.95, 'th': 9.45, 'n': 800, 'st': 0}]
+    -> splice to disk cluster 7426
+  complete: all MCUs decoded and EOI in place
+  FINAL mcus 157464/157464 (100.0%) status 2 COMPLETE runs [(11818, 1), (11899, 7), (16258, 7), (25856, 2), (25942, 15), (30209, 1), (30838, 12), (32892, 6), (60949, 21), (65524, 14), (7426, 54)] missing_at=None
