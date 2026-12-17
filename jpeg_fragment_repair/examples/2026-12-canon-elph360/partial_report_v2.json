@@ -1,0 +1,38 @@
+{
+ "IMG_0032.JPG": [
+  "real data MCUs 0..150019 (95.3%)",
+  "floating fragment 7432 MCUs placed at 150030 (row 463), DC offset [-122, 36, -46], thumb fit 3.9, edge 1.9",
+  "thumbnail-filled MCUs: 13 (0.0%)"
+ ],
+ "IMG_0099.JPG": [
+  "real data MCUs 0..138697 (88.1%)",
+  "floating fragment 17986 MCUs placed at 138709 (row 428), DC offset [-777, -69, 10], thumb fit 14.4, edge 5.3",
+  "thumbnail-filled MCUs: 781 (0.5%)"
+ ],
+ "IMG_0025.JPG": [
+  "real data MCUs 0..98127 (62.3%)",
+  "floating fragment 58969 MCUs placed at 98138 (row 302), DC offset [-323, 56, 69], thumb fit 4.7, edge 4.0",
+  "thumbnail-filled MCUs: 368 (0.2%)"
+ ],
+ "IMG_0025b.JPG": [
+  "real data MCUs 0..98127 (62.3%)",
+  "floating fragment 33384 MCUs placed at 123723 (row 381), DC offset [811, 11, 19], thumb fit 3.8, edge 4.1",
+  "thumbnail-filled MCUs: 25953 (16.5%)"
+ ],
+ "IMG_0017.JPG": [
+  "real data MCUs 0..47223 (30.0%)",
+  "floating fragment 78918 MCUs placed at 78000 (row 240), DC offset [404, -61, 72], thumb fit 6.9, edge 7.7",
+  "thumbnail-filled MCUs: 31323 (19.9%)"
+ ],
+ "IMG_0017b.JPG": [
+  "real data MCUs 0..47223 (30.0%)",
+  "floating fragment 59215 MCUs placed at 97703 (row 301), DC offset [243, -34, 25], thumb fit 6.8, edge 7.5",
+  "thumbnail-filled MCUs: 51026 (32.4%)"
+ ],
+ "IMG_0031.JPG": [
+  "real data MCUs 0..33676 (21.4%)",
+  "floating fragment 40713 MCUs placed at 105794 (row 326), DC offset [-421, -12, 16], thumb fit 5.2, edge 6.8",
+  "floating fragment 10403 MCUs placed at 146520 (row 452), DC offset [-972, 2, -3], thumb fit 2.7, edge 1.7",
+  "thumbnail-filled MCUs: 72672 (46.2%)"
+ ]
+}
